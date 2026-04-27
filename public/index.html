@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Crypto Bot Dashboard</title>
+<script src="/socket.io/socket.io.js"></script>
+<script src="script.js" defer></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Crypto Bot Dashboard</h1>
+<p>Price: <span id="price">0</span></p>
+<p>Balance: <span id="balance">0</span></p>
+<p>MA(25): <span id="ma25">0</span></p>
+<p>ATR(14): <span id="atr14">0</span></p>
+<p>Mode: <span id="mode">Mode 1</span></p>
+<p>Last Profit: <span id="lastProfit">0</span></p>
+<p>Total Profit: <span id="totalProfit">0</span></p>
+<canvas id="profitChart" width="600" height="300"></canvas>
+</body>
+</html>
