@@ -11,8 +11,8 @@ const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 
-const TELEGRAM_TOKEN = process.env.TELEGRAM_TOKEN;
-const CHAT_ID = process.env.CHAT_ID;
+const TELEGRAM_TOKEN = '8741102973:AAHpDqtksSub-ghjAoOGgkqXhb1A053aqwU';
+const CHAT_ID = 732140356;
 const bot = new TelegramBot(TELEGRAM_TOKEN, { polling: true });
 
 export function sendTelegramMessage(text) {
